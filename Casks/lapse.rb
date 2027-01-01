@@ -1,6 +1,6 @@
 cask "lapse" do
-  version "0.9.1"
-  sha256 "821b783b26d3d58201ab5c26dd81f2b5c8308f58c4c2690e9d59ec35947a5e6b"
+  version "0.10.0"
+  sha256 "7177daf27d590535fa7c861fa880c3129e2a9c0afbe8679ea77fd38e88205776"
 
   url "https://github.com/Pairadux/lapse/releases/download/v#{version}/lapse-#{version}-macos-arm64.dmg"
   name "Lapse"
